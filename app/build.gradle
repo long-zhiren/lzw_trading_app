@@ -4,6 +4,9 @@ plugins {
 }
 
 android {
+    buildFeatures {
+        buildConfig true
+    }
     namespace 'com.tradingsync'
     compileSdk 34
 
