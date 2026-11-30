@@ -45,6 +45,9 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+        // 设置版本号显示
+        android.widget.TextView tvVersion = findViewById(R.id.tv_version);
+        tvVersion.setText("v" + com.tradingsync.BuildConfig.VERSION_NAME);
 
         // 绑定导入交割单按钮
         Button btnImport = findViewById(R.id.btn_import);

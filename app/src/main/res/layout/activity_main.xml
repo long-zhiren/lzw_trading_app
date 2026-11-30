@@ -64,4 +64,15 @@
         android:paddingBottom="12dp"
         android:layout_marginTop="16dp" />
 
+    <!-- 版本号显示 -->
+    <TextView
+        android:id="@+id/tv_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="v1.0.1"
+        android:textSize="12sp"
+        android:textColor="#999999"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp"
+        android:layout_gravity="center_horizontal" />
 </LinearLayout>
