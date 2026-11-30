@@ -4,7 +4,7 @@
 
     <!-- 网络权限：用于上传交易记录到后端服务器 -->
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- 存储读取权限：用于选取同花顺交割单 CSV 文件 -->
+    <!-- 存储读取权限：用于选取同花顺交割单 CSV 文件和截图 -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 
     <application
@@ -24,5 +24,13 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 交易记录列表页 -->
+        <activity
+            android:name=".TradeListActivity"
+            android:exported="false"
+            android:label="交易记录" />
+
     </application>
+
 </manifest>
